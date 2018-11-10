@@ -5,6 +5,7 @@
 4. 通过翻译 https://github.com/petkaantonov/bluebird/wiki/Optimization-killers 这篇文章，可以把我从 clean code javascript 开始一直到翻译这篇文章到这篇文章再提到的其他内容形成一个学习路线图，先手画出来，等以后想做成一个电子版的，类似小程序一样的东西，可能就是脑图？然后把自己学习的重点路径表粗显示出来，这样以后学习的时候，一下就可以从头到尾想起来整个学习过程。
 5. 需要把今天如何处理 github pull push 的问题记录下来。
 6. 看 33 concepts，看 九部 的 issue
+7. coolshell 的 程序员技术练级攻略，要看下值不值得买。https://coolshell.cn/articles/4990.html
 
 ### to do list for work
 1. 现在 tdps 的样式都是通过 style 标签加载的，可以考虑通过 extract text 的方式，处理成 link 标签。这样加载这个样式和 js 文件会并行进行。提高第一个页面显示的速度。
