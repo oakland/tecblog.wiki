@@ -7,6 +7,8 @@
 6. 看 33 concepts，看 九部 的 issue
 7. coolshell 的 程序员技术练级攻略，要看下值不值得买。https://coolshell.cn/articles/4990.html
 8. 建一个 github 仓库，用于展示常见的前端面试题。比如数组去重，大数相加等等，每一个题目都可以处理成一个专题。可以用 markdown 的格式，也可以考虑用 react 来做，直接做成一个可以本地打开的网页效果。有目录页和详情页这样。然后其实很多简单的算法都可以去 underscore.js 里去找。就是每个算法，如果 underscore 有的话，就一定要写上 underscore 的思路。
+9. 学习‘极客时间’王争的数据结构和算法课程
+10. 学习 ‘modern operating systems’ 和 'SICP' 这两本书。
 
 ### to do list for work
 1. 现在 tdps 的样式都是通过 style 标签加载的，可以考虑通过 extract text 的方式，处理成 link 标签。这样加载这个样式和 js 文件会并行进行。提高第一个页面显示的速度。
