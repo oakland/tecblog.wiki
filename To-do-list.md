@@ -11,6 +11,7 @@
 10. 学习 ‘modern operating systems’ 和 'SICP' 这两本书。
 11. https://hackernoon.com/programming-with-js-recursion-31371e2bf808
 12. 研究下 chrome 的 performance 板块，看下如何定位问题，优化性能。包括一些常见的内存泄漏等问题好像都可以从这里看到。
+13. 看 understanding ecmascript6，chapter10 typed Arrays 这部分的内容。
 
 ### 今日要做
 - 看链表数据结构（0.5h）
