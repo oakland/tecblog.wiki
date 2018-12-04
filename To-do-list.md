@@ -7,15 +7,11 @@
 6. 看 33 concepts，看 九部 的 issue
 7. coolshell 的 程序员技术练级攻略，要看下值不值得买。https://coolshell.cn/articles/4990.html
 8. 建一个 github 仓库，用于展示常见的前端面试题。比如数组去重，大数相加等等，每一个题目都可以处理成一个专题。可以用 markdown 的格式，也可以考虑用 react 来做，直接做成一个可以本地打开的网页效果。有目录页和详情页这样。然后其实很多简单的算法都可以去 underscore.js 里去找。就是每个算法，如果 underscore 有的话，就一定要写上 underscore 的思路。
-9. 学习‘极客时间’王争的数据结构和算法课程
 10. 学习 ‘modern operating systems’ 和 'SICP' 这两本书。
 11. https://hackernoon.com/programming-with-js-recursion-31371e2bf808
 12. 研究下 chrome 的 performance 板块，看下如何定位问题，优化性能。包括一些常见的内存泄漏等问题好像都可以从这里看到。
-13. 看 understanding ecmascript6，chapter10 typed Arrays 这部分的内容。
 
 ### 今日要做
-- 看链表数据结构（0.5h）
-- 看 js 数组为什么不是数组的原文（0.5h）
 - 看 flow 官网和教程（0.5h）
 - Faster async functions and promises， https://v8.dev/blog/fast-async
 
