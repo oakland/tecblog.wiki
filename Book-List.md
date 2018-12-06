@@ -7,6 +7,7 @@
 5. 大话数据结构
 6. Test Driven(Pratical TDD and acceptance TDD for JAVA developers)
 7. The C programming language
+8. The art of unix programming
 
 ## 人生
 1. 如何面对死亡
