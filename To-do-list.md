@@ -21,3 +21,7 @@
 
 ### to do list for life
 https://www.v2ex.com/t/338980，看下联通升级之后的速度，联系联通是不是要换光猫或者重启下路由器。
+
+### 分享
+Aho-Corasick Automaton
+https://blog.csdn.net/SA14023053/article/details/52073254
