@@ -25,3 +25,6 @@ https://www.v2ex.com/t/338980，看下联通升级之后的速度，联系联通
 ### 分享
 Aho-Corasick Automaton
 https://blog.csdn.net/SA14023053/article/details/52073254
+
+### 机械键盘
+ikbc DC-108红轴108键，黑色
