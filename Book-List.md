@@ -14,4 +14,8 @@
 1. 如何面对死亡
 2. 近距离看美国系列
 
+## 方法论
+http://www.yacoset.com/Home/signs-that-you-re-a-bad-programmer
+https://github.com/charlax/professional-programming
+
 # Books read already
