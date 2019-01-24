@@ -16,6 +16,7 @@
 
 ## 方法论
 http://www.yacoset.com/Home/signs-that-you-re-a-bad-programmer
+http://www.yacoset.com/Home/signs-that-you-re-a-good-programmer
 https://github.com/charlax/professional-programming
 
 # Books read already
