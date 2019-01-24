@@ -8,6 +8,7 @@
 6. Test Driven(Pratical TDD and acceptance TDD for JAVA developers)
 7. The C programming language
 8. The art of unix programming
+9. 程序员修炼之道（https://book.douban.com/subject/5387402/）
 
 ## 人生
 1. 如何面对死亡
