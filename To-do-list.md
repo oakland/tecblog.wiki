@@ -19,6 +19,7 @@
 ### to do list for work
 1. 现在 tdps 的样式都是通过 style 标签加载的，可以考虑通过 extract text 的方式，处理成 link 标签。这样加载这个样式和 js 文件会并行进行。提高第一个页面显示的速度。
 2. https://holmeshe.me/understanding-react-js-source-code-virtual-dom-diff-IX/
+3. 重学 git 和 nginx。git 主要学工作流，nginx 主要学常见配置。
 
 ### to do list for life
 https://www.v2ex.com/t/338980，看下联通升级之后的速度，联系联通是不是要换光猫或者重启下路由器。
