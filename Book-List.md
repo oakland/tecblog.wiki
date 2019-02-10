@@ -9,6 +9,7 @@
 7. The C programming language
 8. The art of unix programming
 9. 程序员修炼之道（https://book.douban.com/subject/5387402/）
+10. CSAPP，知乎的这个[问答](https://www.zhihu.com/question/50533348/answer/125960134)推荐看第三版。
 
 ## 人生
 1. 如何面对死亡
