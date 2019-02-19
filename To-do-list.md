@@ -11,10 +11,14 @@
 11. https://hackernoon.com/programming-with-js-recursion-31371e2bf808
 12. 研究下 chrome 的 performance 板块，看下如何定位问题，优化性能。包括一些常见的内存泄漏等问题好像都可以从这里看到。
 
+
 ### 今日要做
 - 看 flow 官网和教程（0.5h）
 - Faster async functions and promises， https://v8.dev/blog/fast-async
 - https://developers.google.com/web/tools/chrome-devtools/javascript/
+- https://developers.google.com/web/tools/chrome-devtools/console/events
+- https://aerotwist.com/blog/the-anatomy-of-a-frame/
+- https://developers.google.com/web/updates/2015/08/using-requestidlecallback?hl=en
 
 ### to do list for work
 1. 现在 tdps 的样式都是通过 style 标签加载的，可以考虑通过 extract text 的方式，处理成 link 标签。这样加载这个样式和 js 文件会并行进行。提高第一个页面显示的速度。
