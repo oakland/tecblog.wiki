@@ -22,4 +22,6 @@ http://www.yacoset.com/Home/signs-that-you-re-a-bad-programmer
 http://www.yacoset.com/Home/signs-that-you-re-a-good-programmer
 https://github.com/charlax/professional-programming
 
+https://justjavac.com/other/2012/05/15/qualified-programmer-should-read-what-books.html
+
 # Books read already
