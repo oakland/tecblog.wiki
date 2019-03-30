@@ -6,3 +6,6 @@
 
 - https://toddmotto.com/javascript/
 这个博主下面关于 javascript 的文章不错，可以统一看一遍
+
+- https://tylermcginnis.com/courses/advanced-javascript/
+这个课程是一个比较厉害的 js 人员开发的课程，这个网站里有个 blog 的路径，路径下有很多非常不错的博客。可以时不时看一看。
