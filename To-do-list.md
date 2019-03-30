@@ -14,6 +14,7 @@
 14. https://post.smzdm.com/p/a4w0rgxw/#comments/?utm_source=edm&utm_medium=weekly&utm_term=test&utm_campaign=20180813
 15. https://post.smzdm.com/p/and270ev/?utm_source=edm&utm_medium=weekly&utm_term=news&utm_campaign=20180813
 16. 关于线程、进程还有内存地址这些概念我理解的一致不是很好，需要通过一些专业和系统的文章、书籍来梳理一下
+17. inversion of control 这个概念是什么意思。https://en.wikipedia.org/wiki/Inversion_of_control
 
 ### 今日要做
 - 看 flow 官网和教程（0.5h）
