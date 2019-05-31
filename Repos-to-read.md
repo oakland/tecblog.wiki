@@ -9,3 +9,6 @@
 
 - https://tylermcginnis.com/courses/advanced-javascript/
 这个课程是一个比较厉害的 js 人员开发的课程，这个网站里有个 blog 的路径，路径下有很多非常不错的博客。可以时不时看一看。
+
+https://blog.sessionstack.com/how-does-javascript-actually-work-part-1-b0bacc073cf
+https://blog.bitsrc.io/how-does-javascript-work-part-2-40cc15360bc
