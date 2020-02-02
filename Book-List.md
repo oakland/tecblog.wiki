@@ -1,4 +1,5 @@
 https://teachyourselfcs.com/
+https://catonmat.net/top-100-books-part-one
 
 # Books to read
 ## 技术
