@@ -4,6 +4,8 @@ https://www.nand2tetris.org/
 
 # Books to read
 ## 技术
+https://www.html5rocks.com/en/tutorials/?page=1，这个网站的内容不错，有空过一遍，应该可以吸收不少知识，然后做一些总结。
+
 https://www.coderscat.com/best-cs-books
 1. Modern Operating system，这本书，据说是一本奇书，拍案叫绝
 2. SICP
